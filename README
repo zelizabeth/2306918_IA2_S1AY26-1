@@ -1,0 +1,51 @@
+This project is a simple web-based Crochet Store application that allows users to:
+
+Register and log in
+
+Browse products
+
+Add items to a personal shopping cart
+
+Proceed to checkout
+
+View Dashboard of user statistics
+
+Generate and view invoices
+
+Search through all invoices in the console
+
+View user-specific invoices
+
+All application data (users, products, cart, invoices) is stored using LocalStorage in the browser
+
+Login Trn for username in the format [000-000-000]
+password
+
+Register
+Firstname (letters only)
+Lastname (letters only)
+Gender (Select options)
+TRN [000-000-000]
+email (standard email format)
+Phone Number
+Date of birth (18 years or older)
+Password (8 or more characters)
+Confirm Password (previously entered password)
+
+Shipping Form
+country (select options)
+firstname (letters only)
+lastname (letters only)
+street
+city
+zip code (5 digits)
+phone number
+
+Payment Form
+Card Type (select option)
+Name on Card (letters only)
+Expiry Date (Dates older than the current day)
+CVV (3 digits)
+Card Number (numbers only)
+
+Link to live website: https://zelelizabeth.github.io/2306918_IA2_S1AY26/Codes/Index.html 
